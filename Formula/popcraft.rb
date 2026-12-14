@@ -10,23 +10,23 @@ class Popcraft < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.5.0/popcraft-2.5.0-darwin-arm64.tar.gz"
-      sha256 "990a5e9d1802b20299de25f41b3dd2f0de130b73d65645a700f263015ad6b025"
+      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.6.0/popcraft-2.6.0-darwin-arm64.tar.gz"
+      sha256 "105208d129c698798670632272104fe3cd3def4e5563fa1e6dd1fa1131158545"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.5.0/popcraft-2.5.0-darwin-x64.tar.gz"
-      sha256 "4e9c7b2568825390c9a05c857813457c6589cb435f9d3f1d5d8cf35285ecdbd4"
+      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.6.0/popcraft-2.6.0-darwin-x64.tar.gz"
+      sha256 "29a4842cc012d5f7d1ee9d63bb5efddd5484324b6f156e6b1bf287f5b8194ed9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.5.0/popcraft-2.5.0-linux-arm64.tar.gz"
-      sha256 "e9ac8f19d30215fce60ec58222fb2a5bdde502fc431019153ae0a09029726db5"
+      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.6.0/popcraft-2.6.0-linux-arm64.tar.gz"
+      sha256 "04b120ab8f30ef8c09c06c41458c778a7440df44f7824d4747fde8ec90b6039f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.5.0/popcraft-2.5.0-linux-x64.tar.gz"
-      sha256 "2b91e6390ba868abba16b5272374ba6c707d0c86045503a2d4c31b98f4f5e636"
+      url "https://github.com/getpopcraft/homebrew-popcraft/releases/download/v2.6.0/popcraft-2.6.0-linux-x64.tar.gz"
+      sha256 "81c811dc73b23ae8c58054c0b5e247941f7191cd321cd1976d0b00af8e6d5587"
     end
   end
 
